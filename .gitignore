@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+.ivy/
+*.sln.iml
+.idea/**/*
+**/.idea/*
